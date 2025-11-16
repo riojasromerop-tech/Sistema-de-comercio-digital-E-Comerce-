@@ -54,7 +54,7 @@ def save_db(db: Dict) -> None:
 DB = load_db()
 
 
-#
+
 def create_product(
     sku: str,
     name: str,
